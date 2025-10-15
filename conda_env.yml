@@ -2,6 +2,7 @@ channels:
   - conda-forge
 dependencies:
   - python=3.10
+  - numpy<2
   - pip
   - pip:
     - torch==2.2.2

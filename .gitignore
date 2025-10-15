@@ -135,3 +135,6 @@ results
 
 *.png
 *.csv
+
+# singlarity
+*.sif
