@@ -42,7 +42,7 @@ def main():
     list_available_devices()
 
     # 输入选择运行设备
-    user_input = input("\n请输入运行设备 (cpu 或 cuda:0 / cuda:1 / ...)，回车默认cpu：").strip()
+    user_input = input("\n请输入运行设备 (cpu 或 cuda:0 / cuda:1 / ...)， 回车默认cpu：").strip()
     if not user_input:
         user_input = "cpu"
 
