@@ -141,3 +141,5 @@ results
 
 .vscode
 .DS_Store
+dataset
+figs
