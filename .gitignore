@@ -141,7 +141,7 @@ results
 
 .vscode
 .DS_Store
-data_pipeline
+dataset
 figs
 
 *.claude
