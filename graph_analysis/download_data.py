@@ -10,7 +10,7 @@
 """
 from torch_geometric.datasets import Planetoid
 
-dataset = Planetoid(root='dataset/', name='PubMed')
+dataset = Planetoid(root='data_pipeline/', name='PubMed')
 data = dataset[0]
 
 print(data)

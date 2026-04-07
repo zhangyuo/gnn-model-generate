@@ -36,7 +36,7 @@ setup.cfg
 pip-log.txt
 pip-delete-this-directory.txt
 
-# Unit test / coverage reports
+# Unit graph_analysis / coverage reports
 htmlcov/
 .tox/
 .coverage
@@ -120,7 +120,7 @@ log/*
 #log/*
 
 # data path
-#dataset/
+#data_pipeline/
 ogbn_arxiv
 
 # model file
@@ -141,5 +141,7 @@ results
 
 .vscode
 .DS_Store
-dataset
+data_pipeline
 figs
+
+*.claude
